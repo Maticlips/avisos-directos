@@ -1,50 +1,50 @@
 {
   "kick:aquino": {
-    "offlineAt": null,
-    "live": true
+    "live": true,
+    "offlineAt": null
   },
   "kick:davooxeneize": {
-    "offlineAt": null,
-    "live": true
+    "live": true,
+    "offlineAt": null
   },
   "kick:itspennygg": {
-    "offlineAt": null,
-    "live": true
+    "live": true,
+    "offlineAt": null
   },
   "kick:mictia00": {
-    "offlineAt": "2026-12-01T03:15:21.7684353Z",
-    "live": false
+    "live": false,
+    "offlineAt": "2026-12-01T03:15:21.7684353Z"
   },
   "kick:shadoune666": {
-    "offlineAt": null,
-    "live": true
+    "live": true,
+    "offlineAt": null
   },
   "kick:sylvee": {
-    "offlineAt": null,
-    "live": true
+    "live": true,
+    "offlineAt": null
   },
   "kick:zeko": {
-    "offlineAt": null,
-    "live": true
+    "live": true,
+    "offlineAt": null
   },
   "twitch:arigameplays": {
-    "offlineAt": "2026-12-01T03:50:23.7890147Z",
-    "live": false
+    "live": false,
+    "offlineAt": "2026-12-01T03:50:23.7890147Z"
   },
   "twitch:kaicenat": {
-    "offlineAt": null,
-    "live": true
+    "live": true,
+    "offlineAt": null
   },
   "twitch:mictia00": {
-    "offlineAt": "2026-12-01T03:10:28.0597217Z",
-    "live": false
+    "live": false,
+    "offlineAt": "2026-12-01T03:10:28.0597217Z"
   },
   "twitch:shadoune666": {
-    "offlineAt": null,
-    "live": true
+    "live": false,
+    "offlineAt": "2026-12-01T05:00:30.7923975Z"
   },
   "twitch:thegrefg": {
-    "offlineAt": null,
-    "live": true
+    "live": true,
+    "offlineAt": null
   }
 }
