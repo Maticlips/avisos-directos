@@ -35,6 +35,10 @@
     "live": false,
     "offlineAt": "2026-12-01T05:15:24.223179Z"
   },
+  "kick:vickypalami": {
+    "live": true,
+    "offlineAt": null
+  },
   "kick:zeko": {
     "live": false,
     "offlineAt": "2026-12-01T07:25:16.1720189Z"
@@ -74,5 +78,9 @@
   "twitch:thegrefg": {
     "live": false,
     "offlineAt": "2026-12-01T07:45:19.6473396Z"
+  },
+  "twitch:vickypalami": {
+    "live": true,
+    "offlineAt": null
   }
 }
