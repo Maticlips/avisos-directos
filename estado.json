@@ -20,8 +20,8 @@
     "offlineAt": null
   },
   "kick:farfadox": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-01T23:00:28.9914831Z"
   },
   "kick:itspennygg": {
     "live": false,
@@ -72,8 +72,8 @@
     "offlineAt": null
   },
   "twitch:farfadoxvevo": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-01T23:00:28.9914831Z"
   },
   "twitch:girlofnox": {
     "live": false,
