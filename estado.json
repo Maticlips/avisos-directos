@@ -44,7 +44,7 @@
     "offlineAt": "2026-12-01T05:00:30.7923975Z"
   },
   "twitch:thegrefg": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-01T07:45:19.6473396Z"
   }
 }
