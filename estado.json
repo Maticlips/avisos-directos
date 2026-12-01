@@ -20,8 +20,8 @@
     "offlineAt": null
   },
   "kick:sylvee": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-01T05:15:24.2231790Z"
   },
   "kick:zeko": {
     "live": true,
