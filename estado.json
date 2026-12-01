@@ -32,8 +32,8 @@
     "offlineAt": null
   },
   "twitch:mictia00": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-01T03:10:28.0597217Z"
   },
   "twitch:thegrefg": {
     "live": true,
