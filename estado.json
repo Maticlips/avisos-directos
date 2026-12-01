@@ -1,7 +1,7 @@
 {
   "kick:aquino": {
-    "offlineAt": "2026-12-01T05:05:18.4837496Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "kick:carre": {
     "offlineAt": null,
@@ -12,6 +12,10 @@
     "live": true
   },
   "kick:davooxeneize": {
+    "offlineAt": null,
+    "live": true
+  },
+  "kick:diffrent": {
     "offlineAt": null,
     "live": true
   },
