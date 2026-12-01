@@ -36,8 +36,8 @@
     "offlineAt": "2026-12-01T18:45:22.998693Z"
   },
   "kick:shadoune666": {
-    "live": false,
-    "offlineAt": "2026-12-01T20:45:27.2047227Z"
+    "live": true,
+    "offlineAt": null
   },
   "kick:sylvee": {
     "live": true,
@@ -104,8 +104,8 @@
     "offlineAt": "2026-12-01T20:45:27.2047227Z"
   },
   "twitch:thegrefg": {
-    "live": false,
-    "offlineAt": "2026-12-01T07:45:19.6473396Z"
+    "live": true,
+    "offlineAt": null
   },
   "twitch:vickypalami": {
     "live": true,
