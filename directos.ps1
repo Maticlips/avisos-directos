@@ -15,6 +15,19 @@ if ($cfg.PSObject.Properties['minutosGracia']) { $gracia = [int]$cfg.minutosGrac
 
 function Write-Log([string]$m) { Write-Output ("[{0:yyyy-MM-dd HH:mm:ss}Z] {1}" -f [DateTime]::UtcNow, $m) }
 function Get-Lista($v) { @(@($v) | Where-Object { $_ -and "$_".Trim() } | ForEach-Object { "$_".Trim().ToLowerInvariant() } | Select-Object -Unique) }
+# Convierte la hora de inicio que dan Twitch/Kick (texto o DateTime) a UTC; si no hay, usa la hora actual
+function ConvertTo-Utc($v) {
+    if ($v -is [DateTime]) {
+        if ($v.Kind -eq [DateTimeKind]::Local) { return $v.ToUniversalTime() }
+        return [DateTime]::SpecifyKind($v, [DateTimeKind]::Utc)
+    }
+    $d = [DateTime]::MinValue
+    $estilo = [Globalization.DateTimeStyles]::AssumeUniversal -bor [Globalization.DateTimeStyles]::AdjustToUniversal
+    if ($v -and [DateTime]::TryParse("$v", [Globalization.CultureInfo]::InvariantCulture, $estilo, [ref]$d)) { return $d }
+    return [DateTime]::UtcNow
+}
+# Hora de Argentina (UTC-3, sin horario de verano)
+function Get-HoraArgentina($v) { (ConvertTo-Utc $v).AddHours(-3).ToString('HH:mm', [Globalization.CultureInfo]::InvariantCulture) }
 function Split-Lotes($items, [int]$n) { for ($i = 0; $i -lt $items.Count; $i += $n) { ,@($items[$i..([Math]::Min($i + $n, $items.Count) - 1)]) } }
 
 $twitchUsers = Get-Lista $cfg.twitch
@@ -34,8 +47,8 @@ $okPlataforma = @{ twitch = $false; kick = $false }
 
 if ($Prueba) {
     Write-Log 'MODO PRUEBA: datos de ejemplo, no se llama a Twitch, Kick ni Discord.'
-    $enVivo += [pscustomobject]@{ key = 'twitch:rubius'; plataforma = 'Twitch'; login = 'rubius'; nombre = 'Rubius'; titulo = 'GTA VI con amigos'; juego = 'Grand Theft Auto VI'; url = 'https://www.twitch.tv/rubius' }
-    $enVivo += [pscustomobject]@{ key = 'kick:davooxeneize'; plataforma = 'Kick'; login = 'davooxeneize'; nombre = 'davooxeneize'; titulo = 'BUEN LUNES'; juego = 'Just Chatting'; url = 'https://kick.com/davooxeneize' }
+    $enVivo += [pscustomobject]@{ key = 'twitch:rubius'; plataforma = 'Twitch'; login = 'rubius'; nombre = 'Rubius'; titulo = 'GTA VI con amigos'; juego = 'Grand Theft Auto VI'; inicio = '2026-12-01T21:30:05Z'; url = 'https://www.twitch.tv/rubius' }
+    $enVivo += [pscustomobject]@{ key = 'kick:davooxeneize'; plataforma = 'Kick'; login = 'davooxeneize'; nombre = 'davooxeneize'; titulo = 'BUEN LUNES'; juego = 'Just Chatting'; inicio = '2026-12-01 02:15:00'; url = 'https://kick.com/davooxeneize' }
     $okPlataforma.twitch = $true; $okPlataforma.kick = $true
 } else {
     # Twitch (API oficial Helix)
@@ -52,7 +65,7 @@ if ($Prueba) {
                 foreach ($s in (Invoke-RestMethod -Uri "https://api.twitch.tv/helix/streams?first=100&$q" -Headers $h).data) {
                     $login = $s.user_login.ToLowerInvariant()
                     $enVivo += [pscustomobject]@{ key = "twitch:$login"; plataforma = 'Twitch'; login = $login; nombre = $s.user_name
-                                                  titulo = $s.title; juego = $s.game_name; url = "https://www.twitch.tv/$login" }
+                                                  titulo = $s.title; juego = $s.game_name; inicio = $s.started_at; url = "https://www.twitch.tv/$login" }
                 }
             }
             $faltan = @($twitchUsers | Where-Object { -not $existen.ContainsKey($_) })
@@ -76,7 +89,7 @@ if ($Prueba) {
                     if ($c.stream -and $c.stream.is_live) {
                         $juego = ''; if ($c.category) { $juego = $c.category.name }
                         $enVivo += [pscustomobject]@{ key = "kick:$slug"; plataforma = 'Kick'; login = $slug; nombre = $c.slug
-                                                      titulo = $c.stream_title; juego = $juego; url = "https://kick.com/$slug" }
+                                                      titulo = $c.stream_title; juego = $juego; inicio = $c.stream.start_time; url = "https://kick.com/$slug" }
                     }
                 }
             }
@@ -90,6 +103,8 @@ if ($Prueba) {
 # --- Comparar con el estado anterior y avisar ---
 $circulo = [char]::ConvertFromUtf32(0x1F534)   # circulo rojo
 $a       = [char]0x00E1                         # a con tilde
+$o       = [char]0x00F3                         # o con tilde
+$reloj   = [char]::ConvertFromUtf32(0x1F552)   # emoji de reloj
 $cambios = $false
 $vivosAhora = @{}
 foreach ($v in $enVivo) {
@@ -115,6 +130,7 @@ foreach ($v in $enVivo) {
     $msg = "$circulo **$($v.nombre)** est$a en directo en $($v.plataforma)"
     if ($v.titulo) { $msg += ": *$($v.titulo.Trim())*" }
     if ($v.juego)  { $msg += " ($($v.juego))" }
+    $msg += "`n$reloj Prendi$o a las **$(Get-HoraArgentina $v.inicio) hs** (hora Argentina)"
     $msg += "`n$($v.url)"
     if ($cfg.mencion) { $msg = "$($cfg.mencion) $msg" }
 
