@@ -87,6 +87,10 @@
     "live": true,
     "offlineAt": null
   },
+  "twitch:rubius": {
+    "live": true,
+    "offlineAt": null
+  },
   "twitch:shadoune666": {
     "live": true,
     "offlineAt": null
