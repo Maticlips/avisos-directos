@@ -3,6 +3,10 @@
     "live": false,
     "offlineAt": "2026-12-01T05:05:18.4837496Z"
   },
+  "kick:carre": {
+    "live": true,
+    "offlineAt": null
+  },
   "kick:conterstine": {
     "live": true,
     "offlineAt": null
