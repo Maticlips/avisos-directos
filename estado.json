@@ -35,6 +35,10 @@
     "offlineAt": "2026-12-01T03:50:23.7890147Z",
     "live": false
   },
+  "twitch:auronplay": {
+    "offlineAt": null,
+    "live": true
+  },
   "twitch:kaicenat": {
     "offlineAt": "2026-12-01T06:45:21.1147494Z",
     "live": false
