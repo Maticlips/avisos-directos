@@ -8,8 +8,8 @@
     "offlineAt": null
   },
   "kick:mictia00": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-01T03:15:21.7684353Z"
   },
   "kick:shadoune666": {
     "live": true,
@@ -34,6 +34,10 @@
   "twitch:mictia00": {
     "live": false,
     "offlineAt": "2026-12-01T03:10:28.0597217Z"
+  },
+  "twitch:shadoune666": {
+    "live": true,
+    "offlineAt": null
   },
   "twitch:thegrefg": {
     "live": true,
