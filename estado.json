@@ -59,6 +59,10 @@
     "live": true,
     "offlineAt": null
   },
+  "twitch:girlofnox": {
+    "live": true,
+    "offlineAt": null
+  },
   "twitch:kaicenat": {
     "live": false,
     "offlineAt": "2026-12-01T06:45:21.1147494Z"
