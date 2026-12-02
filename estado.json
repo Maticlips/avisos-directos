@@ -8,8 +8,8 @@
     "offlineAt": null
   },
   "kick:carre": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-02T03:55:25.5323548Z"
   },
   "kick:conterstine": {
     "live": false,
