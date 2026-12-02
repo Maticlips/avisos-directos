@@ -28,8 +28,8 @@
     "offlineAt": "2026-12-02T02:10:26.8182991Z"
   },
   "kick:evapartis": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-02T20:10:19.8096953Z"
   },
   "kick:farfadox": {
     "live": false,
@@ -48,8 +48,8 @@
     "offlineAt": null
   },
   "kick:maryblog": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-02T20:10:19.8096953Z"
   },
   "kick:mictia00": {
     "live": true,
