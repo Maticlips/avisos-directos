@@ -39,6 +39,10 @@
     "live": false,
     "offlineAt": "2026-12-01T07:40:24.0489645Z"
   },
+  "kick:maryblog": {
+    "live": true,
+    "offlineAt": null
+  },
   "kick:mictia00": {
     "live": true,
     "offlineAt": null
