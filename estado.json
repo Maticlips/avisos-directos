@@ -1,134 +1,134 @@
 {
   "kick:ansichan": {
-    "live": true,
-    "offlineAt": null
+    "offlineAt": "2026-12-02T06:45:31.1349585Z",
+    "live": false
   },
   "kick:aquino": {
-    "live": true,
-    "offlineAt": null
+    "offlineAt": null,
+    "live": true
   },
   "kick:carre": {
-    "live": false,
-    "offlineAt": "2026-12-02T03:55:25.5323548Z"
+    "offlineAt": "2026-12-02T03:55:25.5323548Z",
+    "live": false
   },
   "kick:conterstine": {
-    "live": false,
-    "offlineAt": "2026-12-02T02:50:18.2825682Z"
+    "offlineAt": "2026-12-02T02:50:18.2825682Z",
+    "live": false
   },
   "kick:davooxeneize": {
-    "live": true,
-    "offlineAt": null
+    "offlineAt": null,
+    "live": true
   },
   "kick:diffrent": {
-    "live": false,
-    "offlineAt": "2026-12-02T03:30:30.0339025Z"
+    "offlineAt": "2026-12-02T03:30:30.0339025Z",
+    "live": false
   },
   "kick:djmariio": {
-    "live": false,
-    "offlineAt": "2026-12-02T02:10:26.8182991Z"
+    "offlineAt": "2026-12-02T02:10:26.8182991Z",
+    "live": false
   },
   "kick:evapartis": {
-    "live": false,
-    "offlineAt": "2026-12-02T02:35:16.7180464Z"
+    "offlineAt": "2026-12-02T02:35:16.7180464Z",
+    "live": false
   },
   "kick:farfadox": {
-    "live": false,
-    "offlineAt": "2026-12-01T23:00:28.9914831Z"
+    "offlineAt": "2026-12-01T23:00:28.9914831Z",
+    "live": false
   },
   "kick:girlofnox": {
-    "live": false,
-    "offlineAt": "2026-12-02T05:30:32.2993069Z"
+    "offlineAt": "2026-12-02T05:30:32.2993069Z",
+    "live": false
   },
   "kick:itspennygg": {
-    "live": false,
-    "offlineAt": "2026-12-01T07:40:24.0489645Z"
+    "offlineAt": "2026-12-01T07:40:24.0489645Z",
+    "live": false
   },
   "kick:maryblog": {
-    "live": false,
-    "offlineAt": "2026-12-02T02:15:29.0395224Z"
+    "offlineAt": "2026-12-02T02:15:29.0395224Z",
+    "live": false
   },
   "kick:mictia00": {
-    "live": true,
-    "offlineAt": null
+    "offlineAt": null,
+    "live": true
   },
   "kick:pirutastic": {
-    "live": false,
-    "offlineAt": "2026-12-01T18:45:22.998693Z"
+    "offlineAt": "2026-12-01T18:45:22.998693Z",
+    "live": false
   },
   "kick:shadoune666": {
-    "live": true,
-    "offlineAt": null
+    "offlineAt": null,
+    "live": true
   },
   "kick:sylvee": {
-    "live": false,
-    "offlineAt": "2026-12-02T05:30:32.2993069Z"
+    "offlineAt": "2026-12-02T05:30:32.2993069Z",
+    "live": false
   },
   "kick:vickypalami": {
-    "live": false,
-    "offlineAt": "2026-12-02T05:15:19.3096211Z"
+    "offlineAt": "2026-12-02T05:15:19.3096211Z",
+    "live": false
   },
   "kick:zeko": {
-    "live": false,
-    "offlineAt": "2026-12-02T05:30:32.2993069Z"
+    "offlineAt": "2026-12-02T05:30:32.2993069Z",
+    "live": false
   },
   "twitch:arigameplays": {
-    "live": false,
-    "offlineAt": "2026-12-01T03:50:23.7890147Z"
+    "offlineAt": "2026-12-01T03:50:23.7890147Z",
+    "live": false
   },
   "twitch:auronplay": {
-    "live": false,
-    "offlineAt": "2026-12-01T20:00:28.9485303Z"
+    "offlineAt": "2026-12-01T20:00:28.9485303Z",
+    "live": false
   },
   "twitch:conterstine": {
-    "live": false,
-    "offlineAt": "2026-12-02T00:00:29.6934572Z"
+    "offlineAt": "2026-12-02T00:00:29.6934572Z",
+    "live": false
   },
   "twitch:diffrent": {
-    "live": false,
-    "offlineAt": "2026-12-01T19:20:19.8845127Z"
+    "offlineAt": "2026-12-01T19:20:19.8845127Z",
+    "live": false
   },
   "twitch:djmariio": {
-    "live": false,
-    "offlineAt": "2026-12-02T02:05:17.248531Z"
+    "offlineAt": "2026-12-02T02:05:17.248531Z",
+    "live": false
   },
   "twitch:farfadoxvevo": {
-    "live": false,
-    "offlineAt": "2026-12-01T23:00:28.9914831Z"
+    "offlineAt": "2026-12-01T23:00:28.9914831Z",
+    "live": false
   },
   "twitch:girlofnox": {
-    "live": false,
-    "offlineAt": "2026-12-01T20:20:24.35952Z"
+    "offlineAt": "2026-12-01T20:20:24.35952Z",
+    "live": false
   },
   "twitch:ibai": {
-    "live": false,
-    "offlineAt": "2026-12-01T20:25:16.832743Z"
+    "offlineAt": "2026-12-01T20:25:16.832743Z",
+    "live": false
   },
   "twitch:kaicenat": {
-    "live": false,
-    "offlineAt": "2026-12-01T06:45:21.1147494Z"
+    "offlineAt": "2026-12-01T06:45:21.1147494Z",
+    "live": false
   },
   "twitch:mictia00": {
-    "live": true,
-    "offlineAt": null
+    "offlineAt": null,
+    "live": true
   },
   "twitch:pirutastic": {
-    "live": false,
-    "offlineAt": "2026-12-01T18:45:22.998693Z"
+    "offlineAt": "2026-12-01T18:45:22.998693Z",
+    "live": false
   },
   "twitch:rubius": {
-    "live": false,
-    "offlineAt": "2026-12-02T01:15:27.3210944Z"
+    "offlineAt": "2026-12-02T01:15:27.3210944Z",
+    "live": false
   },
   "twitch:shadoune666": {
-    "live": false,
-    "offlineAt": "2026-12-01T20:45:27.2047227Z"
+    "offlineAt": "2026-12-01T20:45:27.2047227Z",
+    "live": false
   },
   "twitch:thegrefg": {
-    "live": true,
-    "offlineAt": null
+    "offlineAt": null,
+    "live": true
   },
   "twitch:vickypalami": {
-    "live": false,
-    "offlineAt": "2026-12-02T00:00:29.6934572Z"
+    "offlineAt": "2026-12-02T00:00:29.6934572Z",
+    "live": false
   }
 }
