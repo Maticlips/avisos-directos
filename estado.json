@@ -68,8 +68,8 @@
     "live": false
   },
   "twitch:conterstine": {
-    "offlineAt": null,
-    "live": true
+    "offlineAt": "2026-12-02T00:00:29.6934572Z",
+    "live": false
   },
   "twitch:diffrent": {
     "offlineAt": "2026-12-01T19:20:19.8845127Z",
@@ -116,7 +116,7 @@
     "live": true
   },
   "twitch:vickypalami": {
-    "offlineAt": null,
-    "live": true
+    "offlineAt": "2026-12-02T00:00:29.6934572Z",
+    "live": false
   }
 }
