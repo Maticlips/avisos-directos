@@ -16,8 +16,8 @@
     "live": false
   },
   "kick:conterstine": {
-    "offlineAt": "2026-12-03T04:05:19.5726797Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "kick:davooxeneize": {
     "offlineAt": "2026-12-03T08:25:19.0097172Z",
@@ -76,8 +76,8 @@
     "live": false
   },
   "kick:vickypalami": {
-    "offlineAt": "2026-12-03T05:00:29.9922401Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "kick:westcol": {
     "offlineAt": "2026-12-03T01:00:40.4421086Z",
@@ -148,7 +148,7 @@
     "live": false
   },
   "twitch:vickypalami": {
-    "offlineAt": "2026-12-02T00:00:29.6934572Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   }
 }
