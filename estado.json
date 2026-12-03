@@ -36,8 +36,8 @@
     "live": false
   },
   "kick:farfadox": {
-    "offlineAt": "2026-12-03T06:10:18.955901Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "kick:girlofnox": {
     "offlineAt": "2026-12-02T05:30:32.2993069Z",
