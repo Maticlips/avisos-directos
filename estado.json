@@ -28,8 +28,8 @@
     "offlineAt": null
   },
   "kick:djmariio": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-03T22:35:24.0790126Z"
   },
   "kick:evapartis": {
     "live": false,
@@ -104,8 +104,8 @@
     "offlineAt": "2026-12-01T19:20:19.8845127Z"
   },
   "twitch:djmariio": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-03T22:35:24.0790126Z"
   },
   "twitch:farfadoxvevo": {
     "live": false,
