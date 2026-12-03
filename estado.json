@@ -84,8 +84,8 @@
     "offlineAt": "2026-12-03T01:00:40.4421086Z"
   },
   "kick:zeko": {
-    "live": false,
-    "offlineAt": "2026-12-02T05:30:32.2993069Z"
+    "live": true,
+    "offlineAt": null
   },
   "twitch:arigameplays": {
     "live": false,
