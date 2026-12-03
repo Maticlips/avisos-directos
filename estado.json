@@ -8,8 +8,8 @@
     "offlineAt": "2026-12-03T05:05:18.7350552Z"
   },
   "kick:benitosdr": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-03T05:40:19.4523058Z"
   },
   "kick:carre": {
     "live": false,
