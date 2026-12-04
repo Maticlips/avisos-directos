@@ -64,8 +64,8 @@
     "live": false
   },
   "kick:mictia00": {
-    "offlineAt": null,
-    "live": true
+    "offlineAt": "2026-12-04T22:00:31.2537101Z",
+    "live": false
   },
   "kick:pirutastic": {
     "offlineAt": "2026-12-04T19:55:21.0537575Z",
@@ -136,8 +136,8 @@
     "live": false
   },
   "twitch:mictia00": {
-    "offlineAt": null,
-    "live": true
+    "offlineAt": "2026-12-04T22:00:31.2537101Z",
+    "live": false
   },
   "twitch:pirutastic": {
     "offlineAt": "2026-12-04T19:55:21.0537575Z",
