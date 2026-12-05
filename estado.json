@@ -4,8 +4,8 @@
     "live": false
   },
   "kick:aquino": {
-    "offlineAt": "2026-12-04T01:40:32.1866437Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "kick:bananirou": {
     "offlineAt": null,
