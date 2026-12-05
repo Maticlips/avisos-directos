@@ -124,8 +124,8 @@
     "offlineAt": "2026-12-04T01:35:24.9815137Z"
   },
   "twitch:ibai": {
-    "live": false,
-    "offlineAt": "2026-12-01T20:25:16.832743Z"
+    "live": true,
+    "offlineAt": null
   },
   "twitch:ishowspeed": {
     "live": false,
