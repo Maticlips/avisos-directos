@@ -148,16 +148,16 @@
     "live": false
   },
   "twitch:rubius": {
-    "offlineAt": "2026-12-06T00:10:23.1767819Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "twitch:shadoune666": {
     "offlineAt": "2026-12-06T03:45:24.6088565Z",
     "live": false
   },
   "twitch:thegrefg": {
-    "offlineAt": "2026-12-05T20:00:34.6901764Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "twitch:vickypalami": {
     "offlineAt": "2026-12-06T03:30:27.0686947Z",
