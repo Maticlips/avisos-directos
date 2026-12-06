@@ -28,8 +28,8 @@
     "offlineAt": "2026-12-04T07:55:19.0437598Z"
   },
   "kick:diffrent": {
-    "live": false,
-    "offlineAt": "2026-12-06T03:40:21.4269677Z"
+    "live": true,
+    "offlineAt": null
   },
   "kick:djmariio": {
     "live": false,
