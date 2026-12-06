@@ -16,8 +16,8 @@
     "live": false
   },
   "kick:carre": {
-    "offlineAt": null,
-    "live": true
+    "offlineAt": "2026-12-06T02:30:24.8847155Z",
+    "live": false
   },
   "kick:conterstine": {
     "offlineAt": null,
@@ -136,8 +136,8 @@
     "live": false
   },
   "twitch:maryblog": {
-    "offlineAt": null,
-    "live": true
+    "offlineAt": "2026-12-06T02:30:24.8847155Z",
+    "live": false
   },
   "twitch:mictia00": {
     "offlineAt": null,
