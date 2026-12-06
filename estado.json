@@ -20,8 +20,8 @@
     "offlineAt": "2026-12-06T02:30:24.8847155Z"
   },
   "kick:conterstine": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-06T04:05:22.4850413Z"
   },
   "kick:davooxeneize": {
     "live": false,
@@ -88,8 +88,8 @@
     "offlineAt": null
   },
   "kick:westcol": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-06T04:05:22.4850413Z"
   },
   "kick:zeko": {
     "live": false,
@@ -104,8 +104,8 @@
     "offlineAt": "2026-12-01T20:00:28.9485303Z"
   },
   "twitch:conterstine": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-06T04:05:22.4850413Z"
   },
   "twitch:diffrent": {
     "live": false,
