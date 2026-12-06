@@ -76,8 +76,8 @@
     "offlineAt": "2026-12-05T21:35:18.4195264Z"
   },
   "kick:shadoune666": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-06T03:45:24.6088565Z"
   },
   "kick:sylvee": {
     "live": false,
@@ -152,8 +152,8 @@
     "offlineAt": "2026-12-06T00:10:23.1767819Z"
   },
   "twitch:shadoune666": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-06T03:45:24.6088565Z"
   },
   "twitch:thegrefg": {
     "live": false,
