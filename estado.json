@@ -108,8 +108,8 @@
     "offlineAt": "2026-12-06T20:45:27.0424123Z"
   },
   "twitch:conterstine": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-07T00:40:20.2289814Z"
   },
   "twitch:diffrent": {
     "live": false,
