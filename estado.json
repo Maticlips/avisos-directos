@@ -56,8 +56,8 @@
     "offlineAt": "2026-12-06T10:05:21.7436658Z"
   },
   "kick:lacobraaa": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-07T07:25:16.4974529Z"
   },
   "kick:maryblog": {
     "live": false,
@@ -168,7 +168,7 @@
     "offlineAt": null
   },
   "twitch:vickypalami": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-07T07:25:16.4974529Z"
   }
 }
