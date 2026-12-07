@@ -20,8 +20,8 @@
     "offlineAt": "2026-12-06T02:30:24.8847155Z"
   },
   "kick:conterstine": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-07T06:40:21.9949209Z"
   },
   "kick:davooxeneize": {
     "live": true,
@@ -45,7 +45,7 @@
   },
   "kick:feirlygab": {
     "live": false,
-    "offlineAt": "2026-12-07T06:15:26.6515760Z"
+    "offlineAt": "2026-12-07T06:15:26.651576Z"
   },
   "kick:girlofnox": {
     "live": false,
