@@ -160,15 +160,15 @@
     "live": true
   },
   "twitch:shadoune666": {
-    "offlineAt": null,
-    "live": true
+    "offlineAt": "2026-12-07T22:05:22.2032049Z",
+    "live": false
   },
   "twitch:thegrefg": {
     "offlineAt": null,
     "live": true
   },
   "twitch:vickypalami": {
-    "offlineAt": null,
-    "live": true
+    "offlineAt": "2026-12-07T22:05:22.2032049Z",
+    "live": false
   }
 }
