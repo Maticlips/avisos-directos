@@ -40,8 +40,8 @@
     "live": true
   },
   "kick:farfadox": {
-    "offlineAt": "2026-12-07T02:20:27.5199176Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "kick:feirlygab": {
     "offlineAt": null,
@@ -152,8 +152,8 @@
     "live": true
   },
   "twitch:pirutastic": {
-    "offlineAt": null,
-    "live": true
+    "offlineAt": "2026-12-07T22:10:27.8986742Z",
+    "live": false
   },
   "twitch:rubius": {
     "offlineAt": null,
