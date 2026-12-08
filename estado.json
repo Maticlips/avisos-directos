@@ -156,8 +156,8 @@
     "offlineAt": "2026-12-08T19:50:19.5495507Z"
   },
   "twitch:rubius": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-08T22:20:25.0806680Z"
   },
   "twitch:shadoune666": {
     "live": false,
