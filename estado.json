@@ -60,8 +60,8 @@
     "live": true
   },
   "kick:maryblog": {
-    "offlineAt": "2026-12-08T03:10:21.4040738Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "kick:mernuel": {
     "offlineAt": "2026-12-08T04:05:21.2201877Z",
