@@ -140,8 +140,8 @@
     "live": false
   },
   "twitch:kaicenat": {
-    "offlineAt": "2026-12-05T20:25:19.2853476Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "twitch:maryblog": {
     "offlineAt": "2026-12-07T20:35:17.9114377Z",
