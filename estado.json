@@ -72,8 +72,8 @@
     "live": true
   },
   "kick:pirutastic": {
-    "offlineAt": null,
-    "live": true
+    "offlineAt": "2026-12-08T19:55:16.4964118Z",
+    "live": false
   },
   "kick:robleis": {
     "offlineAt": "2026-12-07T05:40:23.6599077Z",
