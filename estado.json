@@ -12,8 +12,8 @@
     "live": false
   },
   "kick:benitosdr": {
-    "offlineAt": "2026-12-09T06:30:23.7267727Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "kick:carre": {
     "offlineAt": "2026-12-06T02:30:24.8847155Z",
@@ -80,8 +80,8 @@
     "live": false
   },
   "kick:shadoune666": {
-    "offlineAt": "2026-12-09T04:25:17.8168169Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "kick:sylvee": {
     "offlineAt": "2026-12-09T05:40:23.2689632Z",
@@ -160,8 +160,8 @@
     "live": false
   },
   "twitch:shadoune666": {
-    "offlineAt": "2026-12-08T22:00:32.3978873Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "twitch:thegrefg": {
     "offlineAt": null,
