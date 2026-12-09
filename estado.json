@@ -20,8 +20,8 @@
     "offlineAt": "2026-12-06T02:30:24.8847155Z"
   },
   "kick:conterstine": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-09T04:20:18.5193917Z"
   },
   "kick:davooxeneize": {
     "live": true,
@@ -44,8 +44,8 @@
     "offlineAt": "2026-12-08T01:15:22.5001252Z"
   },
   "kick:feirlygab": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-09T04:20:18.5193917Z"
   },
   "kick:girlofnox": {
     "live": false,
@@ -61,7 +61,7 @@
   },
   "kick:maryblog": {
     "live": false,
-    "offlineAt": "2026-12-09T03:05:24.5212550Z"
+    "offlineAt": "2026-12-09T03:05:24.521255Z"
   },
   "kick:mernuel": {
     "live": false,
