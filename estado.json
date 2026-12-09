@@ -100,8 +100,8 @@
     "offlineAt": null
   },
   "twitch:arigameplays": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-09T05:10:18.6711587Z"
   },
   "twitch:auronplay": {
     "live": false,
