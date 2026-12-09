@@ -44,8 +44,8 @@
     "offlineAt": "2026-12-08T01:15:22.5001252Z"
   },
   "kick:feirlygab": {
-    "live": false,
-    "offlineAt": "2026-12-09T04:20:18.5193917Z"
+    "live": true,
+    "offlineAt": null
   },
   "kick:girlofnox": {
     "live": false,
