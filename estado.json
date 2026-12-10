@@ -1,7 +1,7 @@
 {
   "kick:ansichan": {
-    "live": false,
-    "offlineAt": "2026-12-09T08:10:23.2788311Z"
+    "live": true,
+    "offlineAt": null
   },
   "kick:aquino": {
     "live": false,
@@ -44,8 +44,8 @@
     "offlineAt": "2026-12-08T01:15:22.5001252Z"
   },
   "kick:feirlygab": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-10T00:25:21.3751844Z"
   },
   "kick:girlofnox": {
     "live": false,
