@@ -56,8 +56,8 @@
     "offlineAt": "2026-12-10T08:50:21.9611479Z"
   },
   "kick:lacobraaa": {
-    "live": false,
-    "offlineAt": "2026-12-10T05:25:15.61336Z"
+    "live": true,
+    "offlineAt": null
   },
   "kick:maryblog": {
     "live": true,
