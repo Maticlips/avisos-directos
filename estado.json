@@ -128,8 +128,8 @@
     "offlineAt": null
   },
   "twitch:girlofnox": {
-    "live": false,
-    "offlineAt": "2026-12-08T04:45:18.6421061Z"
+    "live": true,
+    "offlineAt": null
   },
   "twitch:ibai": {
     "live": false,
