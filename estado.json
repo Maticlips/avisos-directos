@@ -60,8 +60,8 @@
     "offlineAt": null
   },
   "kick:maryblog": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-11T04:25:25.3882881Z"
   },
   "kick:mernuel": {
     "live": false,
@@ -80,8 +80,8 @@
     "offlineAt": "2026-12-07T05:40:23.6599077Z"
   },
   "kick:shadoune666": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-11T04:25:25.3882881Z"
   },
   "kick:sylvee": {
     "live": false,
