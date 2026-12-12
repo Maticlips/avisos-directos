@@ -20,8 +20,8 @@
     "live": true
   },
   "kick:conterstine": {
-    "offlineAt": null,
-    "live": true
+    "offlineAt": "2026-12-12T04:10:27.1609461Z",
+    "live": false
   },
   "kick:davooxeneize": {
     "offlineAt": "2026-12-11T09:05:23.3245945Z",
@@ -36,8 +36,8 @@
     "live": false
   },
   "kick:evapartis": {
-    "offlineAt": null,
-    "live": true
+    "offlineAt": "2026-12-12T04:10:27.1609461Z",
+    "live": false
   },
   "kick:farfadox": {
     "offlineAt": "2026-12-08T01:15:22.5001252Z",
@@ -124,7 +124,7 @@
     "live": false
   },
   "twitch:feirlygab": {
-    "offlineAt": "2026-12-12T03:35:13.6147040Z",
+    "offlineAt": "2026-12-12T03:35:13.614704Z",
     "live": false
   },
   "twitch:girlofnox": {
