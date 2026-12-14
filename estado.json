@@ -84,8 +84,8 @@
     "offlineAt": "2026-12-07T05:40:23.6599077Z"
   },
   "kick:shadoune666": {
-    "live": false,
-    "offlineAt": "2026-12-14T00:30:22.5405223Z"
+    "live": true,
+    "offlineAt": null
   },
   "kick:sylvee": {
     "live": false,
