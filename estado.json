@@ -12,8 +12,8 @@
     "offlineAt": "2026-12-13T06:20:23.8238658Z"
   },
   "kick:benitosdr": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-14T07:35:24.4037726Z"
   },
   "kick:carre": {
     "live": false,
@@ -133,7 +133,7 @@
   },
   "twitch:feirlygab": {
     "live": false,
-    "offlineAt": "2026-12-14T05:50:20.0123240Z"
+    "offlineAt": "2026-12-14T05:50:20.012324Z"
   },
   "twitch:girlofnox": {
     "live": false,
