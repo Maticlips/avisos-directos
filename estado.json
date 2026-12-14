@@ -20,8 +20,8 @@
     "offlineAt": "2026-12-12T05:20:31.1470941Z"
   },
   "kick:conterstine": {
-    "live": false,
-    "offlineAt": "2026-12-14T00:05:15.6830935Z"
+    "live": true,
+    "offlineAt": null
   },
   "kick:davooxeneize": {
     "live": false,
