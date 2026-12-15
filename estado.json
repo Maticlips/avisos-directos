@@ -52,8 +52,8 @@
     "live": false
   },
   "kick:itspennygg": {
-    "offlineAt": "2026-12-13T09:30:28.8445694Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "kick:lacobraaa": {
     "offlineAt": "2026-12-13T05:35:18.460338Z",
