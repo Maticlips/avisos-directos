@@ -168,8 +168,8 @@
     "live": false
   },
   "twitch:shadoune666": {
-    "offlineAt": "2026-12-11T04:20:22.0058412Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "twitch:sylvee": {
     "offlineAt": "2026-12-14T03:30:23.0056547Z",
