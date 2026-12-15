@@ -20,8 +20,8 @@
     "live": false
   },
   "kick:conterstine": {
-    "offlineAt": "2026-12-15T04:10:27.8439533Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "kick:davooxeneize": {
     "offlineAt": "2026-12-15T07:35:17.3190263Z",
@@ -92,8 +92,8 @@
     "live": false
   },
   "kick:vickypalami": {
-    "offlineAt": "2026-12-15T05:25:17.3734696Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "kick:westcol": {
     "offlineAt": "2026-12-14T03:25:14.4621724Z",
@@ -112,8 +112,8 @@
     "live": true
   },
   "twitch:conterstine": {
-    "offlineAt": "2026-12-12T22:05:20.8125128Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "twitch:diffrent": {
     "offlineAt": "2026-12-01T19:20:19.8845127Z",
@@ -180,7 +180,7 @@
     "live": true
   },
   "twitch:vickypalami": {
-    "offlineAt": "2026-12-13T08:30:26.8046724Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   }
 }
