@@ -120,8 +120,8 @@
     "offlineAt": "2026-12-01T19:20:19.8845127Z"
   },
   "twitch:djmariio": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-16T20:15:32.2671319Z"
   },
   "twitch:evapartis": {
     "live": false,
