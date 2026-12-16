@@ -17,7 +17,7 @@
   },
   "kick:carre": {
     "live": false,
-    "offlineAt": "2026-12-16T01:10:18.7449270Z"
+    "offlineAt": "2026-12-16T01:10:18.744927Z"
   },
   "kick:conterstine": {
     "live": true,
@@ -28,8 +28,8 @@
     "offlineAt": null
   },
   "kick:diffrent": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-16T01:20:21.6062523Z"
   },
   "kick:djmariio": {
     "live": false,
