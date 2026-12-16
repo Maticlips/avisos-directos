@@ -64,8 +64,8 @@
     "live": true
   },
   "kick:mernuel": {
-    "offlineAt": "2026-12-15T04:00:25.1623328Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "kick:mictia00": {
     "offlineAt": null,
