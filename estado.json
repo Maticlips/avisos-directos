@@ -132,8 +132,8 @@
     "offlineAt": "2026-12-07T02:15:23.8789586Z"
   },
   "twitch:feirlygab": {
-    "live": false,
-    "offlineAt": "2026-12-17T00:30:35.0038114Z"
+    "live": true,
+    "offlineAt": null
   },
   "twitch:girlofnox": {
     "live": false,
