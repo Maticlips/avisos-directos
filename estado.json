@@ -152,8 +152,8 @@
     "live": false
   },
   "twitch:maryblog": {
-    "offlineAt": "2026-12-15T20:40:23.7354422Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "twitch:mictia00": {
     "offlineAt": "2026-12-17T14:05:22.5779722Z",
