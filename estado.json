@@ -12,8 +12,8 @@
     "offlineAt": "2026-12-17T06:15:23.2828061Z"
   },
   "kick:benitosdr": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-17T07:05:20.4002670Z"
   },
   "kick:carre": {
     "live": false,
