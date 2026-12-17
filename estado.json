@@ -84,16 +84,16 @@
     "live": true
   },
   "kick:shadoune666": {
-    "offlineAt": null,
-    "live": true
+    "offlineAt": "2026-12-17T04:20:21.8833026Z",
+    "live": false
   },
   "kick:sylvee": {
     "offlineAt": "2026-12-10T03:25:24.0377091Z",
     "live": false
   },
   "kick:vickypalami": {
-    "offlineAt": null,
-    "live": true
+    "offlineAt": "2026-12-17T04:20:21.8833026Z",
+    "live": false
   },
   "kick:westcol": {
     "offlineAt": "2026-12-16T03:25:20.0350387Z",
@@ -180,7 +180,7 @@
     "live": true
   },
   "twitch:vickypalami": {
-    "offlineAt": "2026-12-16T22:05:17.8956489Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   }
 }
