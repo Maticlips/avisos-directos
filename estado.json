@@ -36,8 +36,8 @@
     "live": false
   },
   "kick:evapartis": {
-    "offlineAt": "2026-12-16T00:20:16.702487Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "kick:farfadox": {
     "offlineAt": null,
@@ -176,8 +176,8 @@
     "live": false
   },
   "twitch:thegrefg": {
-    "offlineAt": "2026-12-17T00:10:19.7192346Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "twitch:vickypalami": {
     "offlineAt": "2026-12-16T22:05:17.8956489Z",
