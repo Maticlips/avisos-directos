@@ -40,8 +40,8 @@
     "offlineAt": null
   },
   "kick:farfadox": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-17T03:10:18.1617080Z"
   },
   "kick:feirlygab": {
     "live": false,
