@@ -16,8 +16,8 @@
     "offlineAt": "2026-12-17T07:05:20.400267Z"
   },
   "kick:carre": {
-    "live": false,
-    "offlineAt": "2026-12-16T01:10:18.744927Z"
+    "live": true,
+    "offlineAt": null
   },
   "kick:conterstine": {
     "live": true,
