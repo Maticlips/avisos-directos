@@ -180,7 +180,7 @@
     "live": true
   },
   "twitch:vickypalami": {
-    "offlineAt": "2026-12-17T07:40:23.3035745Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   }
 }
