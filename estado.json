@@ -76,8 +76,8 @@
     "offlineAt": "2026-12-15T23:55:17.9655697Z"
   },
   "kick:pirutastic": {
-    "live": false,
-    "offlineAt": "2026-12-19T17:55:17.8869757Z"
+    "live": true,
+    "offlineAt": null
   },
   "kick:robleis": {
     "live": false,
@@ -160,8 +160,8 @@
     "offlineAt": null
   },
   "twitch:pirutastic": {
-    "live": false,
-    "offlineAt": "2026-12-19T17:40:24.302535Z"
+    "live": true,
+    "offlineAt": null
   },
   "twitch:rubius": {
     "live": false,
