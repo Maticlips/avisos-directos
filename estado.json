@@ -92,8 +92,8 @@
     "offlineAt": "2026-12-10T03:25:24.0377091Z"
   },
   "kick:vickypalami": {
-    "live": false,
-    "offlineAt": "2026-12-19T04:55:35.9757032Z"
+    "live": true,
+    "offlineAt": null
   },
   "kick:westcol": {
     "live": false,
@@ -180,7 +180,7 @@
     "offlineAt": null
   },
   "twitch:vickypalami": {
-    "live": false,
-    "offlineAt": "2026-12-18T22:05:19.6872406Z"
+    "live": true,
+    "offlineAt": null
   }
 }
