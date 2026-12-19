@@ -88,8 +88,8 @@
     "live": true
   },
   "kick:sylvee": {
-    "offlineAt": "2026-12-10T03:25:24.0377091Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "kick:vickypalami": {
     "offlineAt": null,
