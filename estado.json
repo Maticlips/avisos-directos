@@ -108,8 +108,8 @@
     "offlineAt": "2026-12-18T03:30:43.3297693Z"
   },
   "twitch:auronplay": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-20T18:30:29.4112502Z"
   },
   "twitch:conterstine": {
     "live": false,
