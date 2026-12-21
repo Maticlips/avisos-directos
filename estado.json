@@ -4,8 +4,8 @@
     "live": false
   },
   "kick:aquino": {
-    "offlineAt": "2026-12-20T08:30:41.8134671Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "kick:bananirou": {
     "offlineAt": "2026-12-20T04:55:20.6897842Z",
@@ -148,8 +148,8 @@
     "live": false
   },
   "twitch:kaicenat": {
-    "offlineAt": null,
-    "live": true
+    "offlineAt": "2026-12-21T01:15:27.1661442Z",
+    "live": false
   },
   "twitch:maryblog": {
     "offlineAt": "2026-12-18T00:05:27.2643503Z",
