@@ -76,8 +76,8 @@
     "offlineAt": "2026-12-15T23:55:17.9655697Z"
   },
   "kick:pirutastic": {
-    "live": false,
-    "offlineAt": "2026-12-20T21:25:20.5183784Z"
+    "live": true,
+    "offlineAt": null
   },
   "kick:robleis": {
     "live": false,
@@ -133,7 +133,7 @@
   },
   "twitch:feirlygab": {
     "live": false,
-    "offlineAt": "2026-12-22T07:25:26.6236680Z"
+    "offlineAt": "2026-12-22T07:25:26.623668Z"
   },
   "twitch:girlofnox": {
     "live": false,
@@ -160,8 +160,8 @@
     "offlineAt": null
   },
   "twitch:pirutastic": {
-    "live": false,
-    "offlineAt": "2026-12-20T21:25:20.5183784Z"
+    "live": true,
+    "offlineAt": null
   },
   "twitch:rubius": {
     "live": false,
