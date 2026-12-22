@@ -24,8 +24,8 @@
     "live": false
   },
   "kick:davooxeneize": {
-    "offlineAt": "2026-12-22T06:50:30.2837523Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "kick:diffrent": {
     "offlineAt": "2026-12-22T05:50:24.8338827Z",
