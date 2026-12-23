@@ -4,8 +4,8 @@
     "live": false
   },
   "kick:aquino": {
-    "offlineAt": "2026-12-22T05:50:24.8338827Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "kick:bananirou": {
     "offlineAt": "2026-12-20T04:55:20.6897842Z",
@@ -64,8 +64,8 @@
     "live": false
   },
   "kick:mernuel": {
-    "offlineAt": "2026-12-22T02:50:26.946482Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "kick:mictia00": {
     "offlineAt": null,
