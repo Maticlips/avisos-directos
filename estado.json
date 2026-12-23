@@ -176,8 +176,8 @@
     "offlineAt": "2026-12-23T04:35:29.3307668Z"
   },
   "twitch:thegrefg": {
-    "live": false,
-    "offlineAt": "2026-12-23T18:40:28.6794370Z"
+    "live": true,
+    "offlineAt": null
   },
   "twitch:vickypalami": {
     "live": false,
