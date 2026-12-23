@@ -172,8 +172,8 @@
     "offlineAt": "2026-12-20T07:20:28.7278265Z"
   },
   "twitch:sylvee": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-23T04:35:29.3307668Z"
   },
   "twitch:thegrefg": {
     "live": true,
