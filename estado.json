@@ -8,8 +8,8 @@
     "live": false
   },
   "kick:bananirou": {
-    "offlineAt": "2026-12-20T04:55:20.6897842Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "kick:benitosdr": {
     "offlineAt": "2026-12-24T07:00:31.7283135Z",
@@ -32,8 +32,8 @@
     "live": false
   },
   "kick:djmariio": {
-    "offlineAt": null,
-    "live": true
+    "offlineAt": "2026-12-25T23:50:23.9787339Z",
+    "live": false
   },
   "kick:evapartis": {
     "offlineAt": "2026-12-24T02:10:23.3778081Z",
@@ -120,8 +120,8 @@
     "live": false
   },
   "twitch:djmariio": {
-    "offlineAt": null,
-    "live": true
+    "offlineAt": "2026-12-25T23:50:23.9787339Z",
+    "live": false
   },
   "twitch:evapartis": {
     "offlineAt": "2026-12-14T03:25:14.4621724Z",
