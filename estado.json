@@ -52,7 +52,7 @@
     "live": false
   },
   "kick:itspennygg": {
-    "offlineAt": "2026-12-26T09:00:34.4138130Z",
+    "offlineAt": "2026-12-26T09:00:34.413813Z",
     "live": false
   },
   "kick:lacobraaa": {
@@ -76,8 +76,8 @@
     "live": false
   },
   "kick:pirutastic": {
-    "offlineAt": "2026-12-25T18:10:39.418473Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "kick:robleis": {
     "offlineAt": "2026-12-24T07:00:31.7283135Z",
@@ -160,8 +160,8 @@
     "live": true
   },
   "twitch:pirutastic": {
-    "offlineAt": "2026-12-25T18:05:23.8413654Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "twitch:rubius": {
     "offlineAt": "2026-12-08T22:20:25.080668Z",
