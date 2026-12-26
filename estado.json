@@ -1,7 +1,7 @@
 {
   "kick:ansichan": {
-    "offlineAt": "2026-12-25T03:20:25.9877402Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "kick:aquino": {
     "offlineAt": "2026-12-23T04:55:20.3130198Z",
