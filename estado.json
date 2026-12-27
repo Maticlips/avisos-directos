@@ -28,8 +28,8 @@
     "offlineAt": null
   },
   "kick:diffrent": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-27T04:05:21.7138854Z"
   },
   "kick:djmariio": {
     "live": false,
@@ -84,8 +84,8 @@
     "offlineAt": "2026-12-24T07:00:31.7283135Z"
   },
   "kick:shadoune666": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-27T04:05:21.7138854Z"
   },
   "kick:sylvee": {
     "live": false,
