@@ -104,16 +104,16 @@
     "live": true
   },
   "twitch:arigameplays": {
-    "offlineAt": null,
-    "live": true
+    "offlineAt": "2026-12-27T00:10:44.0773328Z",
+    "live": false
   },
   "twitch:auronplay": {
     "offlineAt": "2026-12-20T18:30:29.4112502Z",
     "live": false
   },
   "twitch:conterstine": {
-    "offlineAt": null,
-    "live": true
+    "offlineAt": "2026-12-27T00:10:44.0773328Z",
+    "live": false
   },
   "twitch:diffrent": {
     "offlineAt": "2026-12-17T00:45:24.5088061Z",
@@ -168,8 +168,8 @@
     "live": false
   },
   "twitch:shadoune666": {
-    "offlineAt": null,
-    "live": true
+    "offlineAt": "2026-12-27T00:10:44.0773328Z",
+    "live": false
   },
   "twitch:sylvee": {
     "offlineAt": "2026-12-23T04:35:29.3307668Z",
