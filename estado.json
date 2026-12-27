@@ -100,8 +100,8 @@
     "live": true
   },
   "kick:zeko": {
-    "offlineAt": "2026-12-27T06:45:27.9931965Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "twitch:arigameplays": {
     "offlineAt": "2026-12-27T00:10:44.0773328Z",
@@ -156,8 +156,8 @@
     "live": true
   },
   "twitch:mictia00": {
-    "offlineAt": null,
-    "live": true
+    "offlineAt": "2026-12-27T20:30:37.2645090Z",
+    "live": false
   },
   "twitch:pirutastic": {
     "offlineAt": "2026-12-27T00:30:33.2134399Z",
