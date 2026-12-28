@@ -160,8 +160,8 @@
     "live": true
   },
   "twitch:pirutastic": {
-    "offlineAt": "2026-12-27T00:30:33.2134399Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "twitch:rubius": {
     "offlineAt": "2026-12-08T22:20:25.080668Z",
