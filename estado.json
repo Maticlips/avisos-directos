@@ -1,7 +1,7 @@
 {
   "kick:ansichan": {
     "live": false,
-    "offlineAt": "2026-12-28T06:50:27.9872240Z"
+    "offlineAt": "2026-12-28T06:50:27.987224Z"
   },
   "kick:aquino": {
     "live": false,
@@ -80,8 +80,8 @@
     "offlineAt": "2026-12-27T02:40:27.5131807Z"
   },
   "kick:robleis": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-28T07:15:41.6727901Z"
   },
   "kick:shadoune666": {
     "live": false,
