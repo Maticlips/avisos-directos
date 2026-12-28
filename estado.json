@@ -124,8 +124,8 @@
     "live": false
   },
   "twitch:evapartis": {
-    "offlineAt": "2026-12-14T03:25:14.4621724Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "twitch:farfadoxvevo": {
     "offlineAt": "2026-12-18T03:00:30.4154354Z",
