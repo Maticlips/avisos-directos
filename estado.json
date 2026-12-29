@@ -20,8 +20,8 @@
     "live": false
   },
   "kick:conterstine": {
-    "offlineAt": "2026-12-29T05:45:26.9664887Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "kick:davooxeneize": {
     "offlineAt": "2026-12-29T07:45:23.398391Z",
@@ -112,8 +112,8 @@
     "live": false
   },
   "twitch:conterstine": {
-    "offlineAt": "2026-12-29T05:45:26.9664887Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "twitch:diffrent": {
     "offlineAt": "2026-12-27T22:50:22.2808087Z",
@@ -152,8 +152,8 @@
     "live": false
   },
   "twitch:maryblog": {
-    "offlineAt": "2026-12-29T01:05:19.3996156Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "twitch:mictia00": {
     "offlineAt": "2026-12-28T19:10:30.2953864Z",
