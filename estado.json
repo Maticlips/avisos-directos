@@ -36,8 +36,8 @@
     "live": false
   },
   "kick:evapartis": {
-    "offlineAt": "2026-12-24T02:10:23.3778081Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "kick:farfadox": {
     "offlineAt": "2026-12-18T03:05:30.3439573Z",
