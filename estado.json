@@ -36,8 +36,8 @@
     "offlineAt": "2026-12-27T22:10:22.2739253Z"
   },
   "kick:evapartis": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-29T05:30:32.2108774Z"
   },
   "kick:farfadox": {
     "live": false,
@@ -104,8 +104,8 @@
     "offlineAt": null
   },
   "twitch:arigameplays": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-29T05:30:32.2108774Z"
   },
   "twitch:auronplay": {
     "live": false,
