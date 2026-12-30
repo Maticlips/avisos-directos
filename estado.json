@@ -20,8 +20,8 @@
     "live": false
   },
   "kick:conterstine": {
-    "offlineAt": "2026-12-30T00:05:25.2494135Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "kick:davooxeneize": {
     "offlineAt": "2026-12-30T08:00:48.3363351Z",
@@ -112,8 +112,8 @@
     "live": false
   },
   "twitch:conterstine": {
-    "offlineAt": "2026-12-30T00:05:25.2494135Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "twitch:diffrent": {
     "offlineAt": "2026-12-27T22:50:22.2808087Z",
