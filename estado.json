@@ -60,8 +60,8 @@
     "live": false
   },
   "kick:maryblog": {
-    "offlineAt": "2026-12-29T02:55:24.5979781Z",
-    "live": false
+    "offlineAt": null,
+    "live": true
   },
   "kick:mernuel": {
     "offlineAt": "2026-12-28T03:40:30.9371899Z",
@@ -152,8 +152,8 @@
     "live": false
   },
   "twitch:maryblog": {
-    "offlineAt": null,
-    "live": true
+    "offlineAt": "2026-12-30T20:05:21.9969885Z",
+    "live": false
   },
   "twitch:mictia00": {
     "offlineAt": "2026-12-28T19:10:30.2953864Z",
