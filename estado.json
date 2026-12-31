@@ -156,8 +156,8 @@
     "offlineAt": "2026-12-30T20:05:21.9969885Z"
   },
   "twitch:mictia00": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-31T18:30:31.9077499Z"
   },
   "twitch:pirutastic": {
     "live": false,
