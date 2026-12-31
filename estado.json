@@ -68,8 +68,8 @@
     "offlineAt": "2026-12-28T03:40:30.9371899Z"
   },
   "kick:mictia00": {
-    "live": false,
-    "offlineAt": "2026-12-28T19:10:30.2953864Z"
+    "live": true,
+    "offlineAt": null
   },
   "kick:momoladinastia": {
     "live": false,
@@ -156,8 +156,8 @@
     "offlineAt": "2026-12-30T20:05:21.9969885Z"
   },
   "twitch:mictia00": {
-    "live": false,
-    "offlineAt": "2026-12-28T19:10:30.2953864Z"
+    "live": true,
+    "offlineAt": null
   },
   "twitch:pirutastic": {
     "live": false,
