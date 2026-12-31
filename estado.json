@@ -96,8 +96,8 @@
     "offlineAt": "2026-12-31T03:50:36.2582062Z"
   },
   "kick:westcol": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-31T05:05:22.9326189Z"
   },
   "kick:zeko": {
     "live": true,
