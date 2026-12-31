@@ -84,8 +84,8 @@
     "offlineAt": "2026-12-30T02:50:29.2596002Z"
   },
   "kick:shadoune666": {
-    "live": true,
-    "offlineAt": null
+    "live": false,
+    "offlineAt": "2026-12-31T02:15:29.6691932Z"
   },
   "kick:sylvee": {
     "live": false,
@@ -169,7 +169,7 @@
   },
   "twitch:shadoune666": {
     "live": false,
-    "offlineAt": "2026-12-31T02:10:24.7018630Z"
+    "offlineAt": "2026-12-31T02:10:24.701863Z"
   },
   "twitch:sylvee": {
     "live": false,
