@@ -20,8 +20,8 @@
     "offlineAt": "2026-12-31T03:25:23.604001Z"
   },
   "kick:conterstine": {
-    "live": false,
-    "offlineAt": "2026-12-31T04:45:28.6738657Z"
+    "live": true,
+    "offlineAt": null
   },
   "kick:davooxeneize": {
     "live": false,
@@ -84,8 +84,8 @@
     "offlineAt": "2026-12-31T07:45:26.4637678Z"
   },
   "kick:shadoune666": {
-    "live": false,
-    "offlineAt": "2027-01-02T03:10:23.8768942Z"
+    "live": true,
+    "offlineAt": null
   },
   "kick:sylvee": {
     "live": false,
@@ -112,8 +112,8 @@
     "offlineAt": "2026-12-27T22:15:28.2183363Z"
   },
   "twitch:conterstine": {
-    "live": false,
-    "offlineAt": "2026-12-31T04:45:28.6738657Z"
+    "live": true,
+    "offlineAt": null
   },
   "twitch:diffrent": {
     "live": false,
